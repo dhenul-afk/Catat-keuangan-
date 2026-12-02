@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.use_as_origin"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.catatkeuangan.app",
+      "sha256_cert_fingerprints": ["45:3D:87:E8:EC:F7:93:1F:91:40:D5:48:53:14:96:DD:A2:B6:7D:30:92:9F:F7:1F:E5:B4:E9:3B:46:DE:05:B3"]
+    }
+  }
+]
