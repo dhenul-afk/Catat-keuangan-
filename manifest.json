@@ -1,0 +1,75 @@
+{
+  "background_color": "#0B1712",
+  "categories": [
+    "finance"
+  ],
+  "description": "Aplikasi catat keuangan pribadi: pemasukan, pengeluaran, kantong anggaran, dan riwayat transaksi.",
+  "dir": "ltr",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "./index.html",
+  "lang": "id",
+  "name": "Catat Keuangan",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Catat Keuangan",
+  "shortcuts": [
+    {
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Catat Transaksi",
+      "short_name": "Catat",
+      "url": "./index.html?source=pwa#tambah"
+    },
+    {
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Lihat Kantong",
+      "short_name": "Kantong",
+      "url": "./index.html?source=pwa#kantong"
+    },
+    {
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Lihat Riwayat",
+      "short_name": "Riwayat",
+      "url": "./index.html?source=pwa#riwayat"
+    }
+  ],
+  "start_url": "./index.html?source=pwa",
+  "theme_color": "#0B1712"
+}
